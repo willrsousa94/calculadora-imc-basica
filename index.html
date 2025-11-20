@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Calculadora IMC</title>
+  </head>
+  <body>
+    <header class="titulo">
+      <h1>Calculadora IMC</h1>
+    </header>
+
+    <main>
+      <section class="imc-box">
+        <h2>Calcule seu IMC abaixo</h2>
+
+        <form class="imc-form">
+          <div>
+            <input type="text" placeholder="Peso em quilogramas" id="peso" />
+            <span>kg</span>
+          </div>
+          <div>
+            <input type="text" placeholder="Altura em metros" id="altura" />
+            <span>cm</span>
+          </div>
+
+          <button type="button" id="calc">Calcular</button>
+        </form>
+
+        <p id="imc-value">Valor do IMC:</p>
+        <p id="imc-result">Classificação do IMC:</p>
+      </section>
+    </main>
+    <footer>&copy; Todos os direitos reservados</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
